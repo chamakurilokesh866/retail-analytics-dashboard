@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# Generated data and charts ARE committed on purpose so the results are
+# visible on GitHub without running the code.
